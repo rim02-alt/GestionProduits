@@ -1,0 +1,48 @@
+/* Fond de la fenêtre */
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-background-color: #f4f4f4;
+}
+
+/* étiquettes (labels) */
+.label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #333;
+}
+
+/* champs de texte */
+.text-field, .combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #ccc;
+    -fx-border-radius: 5px;
+    -fx-padding: 5px;
+}
+
+/* boutons */
+.button {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-border-radius: 5px;
+    -fx-padding: 6px 12px;
+}
+.button:hover {
+    -fx-background-color: #2980b9;
+}
+
+/* TableView */
+.table-view {
+    -fx-border-color: #ddd;
+}
+.table-view .column-header {
+    -fx-background-color: #5dade2;
+    -fx-text-fill: white;
+}
+.table-row-cell:odd {
+    -fx-background-color: #f9f9f9;
+}
+.table-row-cell:even {
+    -fx-background-color: white;
+}
+
+

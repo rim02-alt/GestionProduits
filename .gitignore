@@ -1,0 +1,9 @@
+nbproject/
+build/
+dist/
+nb-configuration.xml
+*.class
+.DS_Store
+Thumbs.db
+*.log
+
